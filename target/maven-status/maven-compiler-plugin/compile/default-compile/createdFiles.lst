@@ -1,0 +1,7 @@
+com\voting\votingapp\VotingappApplication.class
+com\voting\controllers\PollController.class
+com\voting\repositories\PollRepository.class
+com\voting\services\PollService.class
+com\voting\model\OptionVote.class
+com\voting\model\Poll.class
+com\voting\request\Vote.class
